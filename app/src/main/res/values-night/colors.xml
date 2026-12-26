@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dynamic Material You widget color tokens (API < 31 dark fallbacks) -->
+    <color name="widget_sys_surface">#FF3A3342</color>
+    <color name="widget_sys_surface_alt">#FF4A4154</color>
+    <color name="widget_sys_accent">#FFD0BCFF</color>
+    <color name="widget_sys_accent_secondary">#FFEFB8C8</color>
+    <color name="widget_sys_ink">#FFF6EFFA</color>
+    <color name="widget_sys_ink_muted">#FFD4C8D8</color>
+    <color name="widget_sys_hand_hour">#FFF2E8EC</color>
+    <color name="widget_sys_hand_minute">#FF9E828C</color>
+    <color name="widget_sys_hand_second">#FFD0BCFF</color>
+    <color name="widget_sys_weather_sun">#FFFFD54F</color>
+    <color name="widget_sys_weather_moon">#FF90CAF9</color>
+    <color name="widget_sys_weather_cloud">#FFD7DDE3</color>
+</resources>

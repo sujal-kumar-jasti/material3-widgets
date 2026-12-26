@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/world_bg"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:contentDescription="@string/widget_name_world_clock"
+        android:scaleType="fitXY"
+        android:src="@drawable/shape_bg_wide_squircle" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:paddingHorizontal="12dp"
+        android:paddingVertical="10dp">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tz1_label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/outfit"
+                android:text="NYC"
+                android:textColor="@color/widget_sys_accent"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+
+            <TextClock
+                android:id="@+id/tz1_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/outfit"
+                android:format12Hour="HH:mm"
+                android:format24Hour="HH:mm"
+                android:textColor="@color/widget_sys_ink"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:timeZone="America/New_York" />
+
+            <TextClock
+                android:id="@+id/tz1_day"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/outfit"
+                android:format12Hour="EEE"
+                android:format24Hour="EEE"
+                android:textColor="@color/widget_sys_ink_muted"
+                android:textSize="10sp"
+                android:timeZone="America/New_York" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tz2_label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/outfit"
+                android:text="LDN"
+                android:textColor="@color/widget_sys_accent"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+
+            <TextClock
+                android:id="@+id/tz2_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/outfit"
+                android:format12Hour="HH:mm"
+                android:format24Hour="HH:mm"
+                android:textColor="@color/widget_sys_ink"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:timeZone="Europe/London" />
+
+            <TextClock
+                android:id="@+id/tz2_day"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/outfit"
+                android:format12Hour="EEE"
+                android:format24Hour="EEE"
+                android:textColor="@color/widget_sys_ink_muted"
+                android:textSize="10sp"
+                android:timeZone="Europe/London" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tz3_label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/outfit"
+                android:text="TYO"
+                android:textColor="@color/widget_sys_accent"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+
+            <TextClock
+                android:id="@+id/tz3_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/outfit"
+                android:format12Hour="HH:mm"
+                android:format24Hour="HH:mm"
+                android:textColor="@color/widget_sys_ink"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:timeZone="Asia/Tokyo" />
+
+            <TextClock
+                android:id="@+id/tz3_day"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/outfit"
+                android:format12Hour="EEE"
+                android:format24Hour="EEE"
+                android:textColor="@color/widget_sys_ink_muted"
+                android:textSize="10sp"
+                android:timeZone="Asia/Tokyo" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tz4_label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/outfit"
+                android:text="SYD"
+                android:textColor="@color/widget_sys_accent"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+
+            <TextClock
+                android:id="@+id/tz4_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/outfit"
+                android:format12Hour="HH:mm"
+                android:format24Hour="HH:mm"
+                android:textColor="@color/widget_sys_ink"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:timeZone="Australia/Sydney" />
+
+            <TextClock
+                android:id="@+id/tz4_day"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/outfit"
+                android:format12Hour="EEE"
+                android:format24Hour="EEE"
+                android:textColor="@color/widget_sys_ink_muted"
+                android:textSize="10sp"
+                android:timeZone="Australia/Sydney" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Android 12+ live Material You wallpaper colors (Dark Mode — vivid wallpaper-tinted surfaces) -->
+    <color name="widget_sys_surface">@android:color/system_accent2_700</color>
+    <color name="widget_sys_surface_alt">@android:color/system_accent2_600</color>
+    <color name="widget_sys_accent">@android:color/system_accent1_200</color>
+    <color name="widget_sys_accent_secondary">@android:color/system_accent3_200</color>
+    <color name="widget_sys_ink">@android:color/system_accent1_50</color>
+    <color name="widget_sys_ink_muted">@android:color/system_neutral2_100</color>
+    <color name="widget_sys_hand_hour">@android:color/system_accent1_50</color>
+    <color name="widget_sys_hand_minute">@android:color/system_accent3_200</color>
+    <color name="widget_sys_hand_second">@android:color/system_accent1_200</color>
+    <color name="widget_sys_weather_sun">#FFFFD54F</color>
+    <color name="widget_sys_weather_moon">#FF8AB4F8</color>
+    <color name="widget_sys_weather_cloud">#FFE8EAED</color>
+</resources>

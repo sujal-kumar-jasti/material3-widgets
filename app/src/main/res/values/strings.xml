@@ -1,0 +1,91 @@
+<resources>
+    <string name="app_name">Material 3 Widgets</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_widgets">Widgets</string>
+    <string name="nav_create">Create</string>
+    <string name="nav_activity">Activity</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- 8 Signature Pixel-Style Glance Widgets -->
+    <string name="widget_name_scallop_clock">Scalloped Clock</string>
+    <string name="widget_desc_scallop_clock">Iconic 12-petal Material You analog clock with rounded capsule hands.</string>
+    <string name="widget_name_stacked_clock">Stacked Pill Clock</string>
+    <string name="widget_desc_stacked_clock">Expressive stacked digital hours and minutes inside a pastel pill.</string>
+    <string name="widget_name_pebble_weather">Pebble Weather</string>
+    <string name="widget_desc_pebble_weather">Organic tilted pebble temperature card with overlapping sun &amp; cloud.</string>
+    <string name="widget_name_clover_capture">Clover Quick Capture</string>
+    <string name="widget_desc_clover_capture">4-lobed petal hub with one-tap water, focus, habit, and spend logs.</string>
+    <string name="widget_name_focus_timer">Focus Timer</string>
+    <string name="widget_desc_focus_timer">Circular stopwatch dial with overlapping Play/Pause and Reset pills.</string>
+    <string name="widget_name_world_clock">Dual World Clock</string>
+    <string name="widget_desc_world_clock">Paired dark rounded squares comparing your local time and a second city.</string>
+    <string name="widget_name_dot_matrix">Dot-Matrix Streak</string>
+    <string name="widget_desc_dot_matrix">5x5 habit dot grid paired with expressive battery readout.</string>
+    <string name="widget_name_people_contacts">People &amp; Messages</string>
+    <string name="widget_desc_people_contacts">Starred contacts with instant Call and SMS composer shortcuts.</string>
+    <string name="widget_name_now_playing">Now Playing</string>
+    <string name="widget_desc_now_playing">Live media controller with track, artist, progress arc, and transport controls.</string>
+    <string name="widget_name_steps_ring">Steps Orbital Ring</string>
+    <string name="widget_desc_steps_ring">Health Connect steps progress ring paired with last night\'s sleep.</string>
+    <string name="widget_name_calendar_countdown">Event Countdown</string>
+    <string name="widget_desc_calendar_countdown">Next calendar event countdown inside an expressive organic dial.</string>
+    <string name="widget_name_screen_bubble">Screen Time Bubble</string>
+    <string name="widget_desc_screen_bubble">Liquid wave bubble rising with your daily screen time usage.</string>
+    <string name="widget_name_battery_bubble">Battery &amp; Gear</string>
+    <string name="widget_desc_battery_bubble">Liquid battery wave for phone plus connected Bluetooth buds or watch.</string>
+    <string name="widget_name_daily_quote">Daily Quote</string>
+    <string name="widget_desc_daily_quote">Editorial daily affirmation and tap-to-shuffle quote silhouette.</string>
+    <string name="widget_name_compass_tools">Compass &amp; Tools</string>
+    <string name="widget_desc_compass_tools">Live magnetic compass dial with one-tap torch and quick tools.</string>
+    <string name="notif_listener_label">Material 3 Widgets Media &amp; Alerts</string>
+
+    <!-- New Native Live & Preset Widgets -->
+    <string name="widget_name_split_clock">Split Pill Clock</string>
+    <string name="widget_name_day_clock_pill">Day &amp; Time Pill</string>
+    <string name="widget_name_calendar_clock_combo">Month &amp; Analog Clock</string>
+    <string name="widget_name_wide_weather">Wide Weather Strip</string>
+    <string name="widget_name_uv_dial">UV Index Dial</string>
+    <string name="widget_name_sun_arc">Sunrise &amp; Sunset</string>
+    <string name="widget_name_device_rings">Device Stats 4-Ring</string>
+    <string name="widget_name_battery_pill">Battery Pill</string>
+    <string name="widget_name_battery_blocks">Battery Blocks</string>
+    <string name="widget_name_single_contact">Single Contact</string>
+    <string name="widget_name_calendar_tearoff">Tear-Off Day</string>
+    <string name="widget_name_calendar_three_day">3-Day Calendar Strip</string>
+    <string name="widget_name_reminders_list">Reminders Checklist</string>
+    <string name="widget_name_daily_note">Daily Note</string>
+    <string name="widget_name_quick_toggles">Quick Toggles</string>
+    <string name="widget_name_photo_frame">Photo Frame</string>
+
+    <!-- Existing General Glance Widgets -->
+    <string name="widget_name_morning">Morning Dashboard</string>
+    <string name="widget_desc_morning">Clock, battery, weather, next events, and step goal in one calm card.</string>
+    <string name="widget_name_compact">Live Metric</string>
+    <string name="widget_desc_compact">Compact battery, storage, steps, or weather readout.</string>
+    <string name="widget_name_quick_log">Quick Log Counter</string>
+    <string name="widget_desc_quick_log">Tap +1 directly on your home screen to log water or habits.</string>
+    <string name="widget_name_agenda">Today Agenda</string>
+    <string name="widget_desc_agenda">Your next upcoming calendar events with refresh status.</string>
+
+    <!-- Universal Command -->
+    <string name="home_prompt_placeholder">What do you want to see, make or do?</string>
+    <string name="home_prompt_cta">Go</string>
+    <string name="home_tagline">Pixel-inspired expressive widgets. Local-first.</string>
+
+    <!-- Notifications -->
+    <string name="channel_reminders_name">Reminders &amp; Goals</string>
+    <string name="channel_reminders_desc">Scheduled reminders and multi-step goal check-ins.</string>
+    <string name="channel_alerts_name">Watcher Alerts</string>
+    <string name="channel_alerts_desc">Battery, screen time, weather, and custom threshold alerts.</string>
+
+    <!-- General -->
+    <string name="action_refresh">Refresh</string>
+    <string name="action_pin">Add to Home Screen</string>
+    <string name="action_customize">Customize</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_undo">Undo</string>
+</resources>

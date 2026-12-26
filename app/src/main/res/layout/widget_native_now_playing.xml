@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="2dp">
+
+    <!-- Full-bleed rounded album art (or tonal vinyl gradient) with dark scrim -->
+    <ImageView
+        android:id="@+id/np_bg"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:contentDescription="Album artwork backdrop"
+        android:scaleType="fitXY"
+        android:src="@drawable/shape_bg_wide_squircle" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:paddingHorizontal="14dp"
+        android:paddingVertical="12dp">
+
+        <!-- Top strip: Music badge + source device pill -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/np_badge_icon"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:background="@drawable/bg_media_glass_pill"
+                android:contentDescription="Music"
+                android:padding="4dp"
+                android:src="@drawable/ic_media_note" />
+
+            <TextView
+                android:id="@+id/np_duration"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_weight="1"
+                android:fontFamily="@font/outfit"
+                android:maxLines="1"
+                android:textColor="#D9FFFFFF"
+                android:textSize="10sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/np_source"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_media_glass_pill"
+                android:ellipsize="end"
+                android:fontFamily="@font/outfit"
+                android:maxLines="1"
+                android:paddingHorizontal="10dp"
+                android:paddingVertical="3dp"
+                android:text="This phone"
+                android:textColor="#FFFFFFFF"
+                android:textSize="10sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Track title & artist -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:gravity="center_vertical"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/np_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:fontFamily="@font/outfit"
+                android:maxLines="1"
+                android:text="Nothing playing"
+                android:textColor="#FFFFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/np_artist"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="1dp"
+                android:ellipsize="end"
+                android:fontFamily="@font/outfit"
+                android:maxLines="1"
+                android:text="Tap Play to resume"
+                android:textColor="#CCFFFFFF"
+                android:textSize="11sp" />
+        </LinearLayout>
+
+        <!-- Wavy scrubber overlaid with 4 invisible tappable seek segments (25% / 50% / 75% / 95%) -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="24dp"
+            android:layout_marginBottom="4dp">
+
+            <ViewFlipper
+                android:id="@+id/np_wave_flipper"
+                android:layout_width="match_parent"
+                android:layout_height="20dp"
+                android:layout_gravity="center_vertical"
+                android:autoStart="true"
+                android:contentDescription="Playback progress"
+                android:flipInterval="220">
+
+                <ImageView
+                    android:id="@+id/np_wave_0"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:importantForAccessibility="no"
+                    android:scaleType="fitXY" />
+
+                <ImageView
+                    android:id="@+id/np_wave_1"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:importantForAccessibility="no"
+                    android:scaleType="fitXY" />
+
+                <ImageView
+                    android:id="@+id/np_wave_2"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:importantForAccessibility="no"
+                    android:scaleType="fitXY" />
+
+                <ImageView
+                    android:id="@+id/np_wave_3"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:importantForAccessibility="no"
+                    android:scaleType="fitXY" />
+
+                <ImageView
+                    android:id="@+id/np_wave_4"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:importantForAccessibility="no"
+                    android:scaleType="fitXY" />
+
+                <ImageView
+                    android:id="@+id/np_wave_5"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:importantForAccessibility="no"
+                    android:scaleType="fitXY" />
+            </ViewFlipper>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/np_seek_25"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:contentDescription="Jump to 25 percent"
+                    android:text="" />
+
+                <TextView
+                    android:id="@+id/np_seek_50"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:contentDescription="Jump to 50 percent"
+                    android:text="" />
+
+                <TextView
+                    android:id="@+id/np_seek_75"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:contentDescription="Jump to 75 percent"
+                    android:text="" />
+
+                <TextView
+                    android:id="@+id/np_seek_95"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:contentDescription="Jump near end"
+                    android:text="" />
+            </LinearLayout>
+        </FrameLayout>
+
+        <!-- Vector transport & -15s/+15s jump controls -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/np_prev"
+                android:layout_width="36dp"
+                android:layout_height="34dp"
+                android:background="@drawable/bg_media_glass_pill"
+                android:contentDescription="Previous track"
+                android:padding="7dp"
+                android:src="@drawable/ic_media_prev" />
+
+            <TextView
+                android:id="@+id/np_rewind"
+                android:layout_width="42dp"
+                android:layout_height="34dp"
+                android:layout_marginStart="6dp"
+                android:background="@drawable/bg_media_glass_pill"
+                android:contentDescription="Rewind 15 seconds"
+                android:fontFamily="@font/outfit"
+                android:gravity="center"
+                android:text="−15"
+                android:textColor="#FFFFFFFF"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+
+            <ImageView
+                android:id="@+id/np_toggle"
+                android:layout_width="56dp"
+                android:layout_height="36dp"
+                android:layout_marginHorizontal="8dp"
+                android:background="@drawable/bg_widget_pill_accent"
+                android:contentDescription="Play or pause"
+                android:padding="6dp"
+                android:src="@drawable/ic_media_play" />
+
+            <TextView
+                android:id="@+id/np_forward"
+                android:layout_width="42dp"
+                android:layout_height="34dp"
+                android:layout_marginEnd="6dp"
+                android:background="@drawable/bg_media_glass_pill"
+                android:contentDescription="Forward 15 seconds"
+                android:fontFamily="@font/outfit"
+                android:gravity="center"
+                android:text="+15"
+                android:textColor="#FFFFFFFF"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+
+            <ImageView
+                android:id="@+id/np_next"
+                android:layout_width="36dp"
+                android:layout_height="34dp"
+                android:background="@drawable/bg_media_glass_pill"
+                android:contentDescription="Next track"
+                android:padding="7dp"
+                android:src="@drawable/ic_media_next" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

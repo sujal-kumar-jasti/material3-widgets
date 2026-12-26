@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="2dp">
+
+    <ImageView
+        android:id="@+id/bp_bg"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:importantForAccessibility="no"
+        android:scaleType="fitXY"
+        android:src="@drawable/shape_bg_wide_stadium" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="14dp">
+
+        <ImageView
+            android:id="@+id/bp_bolt"
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:contentDescription="Battery status"
+            android:src="@drawable/ic_wdg_bolt" />
+
+        <TextView
+            android:id="@+id/bp_pct"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:fontFamily="@font/outfit"
+            android:text="—"
+            android:textColor="@color/widget_sys_ink"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:id="@+id/bp_bar"
+            android:layout_width="0dp"
+            android:layout_height="14dp"
+            android:layout_marginHorizontal="10dp"
+            android:layout_weight="1"
+            android:contentDescription="Battery level segments"
+            android:scaleType="fitXY" />
+
+        <TextView
+            android:id="@+id/bp_status"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/outfit"
+            android:maxLines="1"
+            android:text="—"
+            android:textColor="@color/widget_sys_accent"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+</FrameLayout>

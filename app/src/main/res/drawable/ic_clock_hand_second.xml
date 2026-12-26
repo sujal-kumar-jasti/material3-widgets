@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Iconic Pixel-style clean orbiting floating second dot (no stem clutter) -->
+    <path
+        android:fillColor="@color/widget_sys_hand_second"
+        android:pathData="M100,12 A8.5,8.5 0 1,1 99.99,12 Z" />
+</vector>

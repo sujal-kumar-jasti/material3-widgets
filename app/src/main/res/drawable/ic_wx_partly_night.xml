@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Crisp night crescent moon behind cloud (matches Pixel Weather night widget!) -->
+    <path
+        android:fillColor="@color/widget_sys_weather_moon"
+        android:pathData="M18.5,6.5 C12.7,7.5 8.5,12.5 8.5,18.5 C8.5,22.1 10.1,25.3 12.7,27.5 C13.7,23.8 16.5,20.9 20.1,19.8 C19.5,18.3 19.2,16.7 19.2,15 C19.2,11.7 20.5,8.7 22.6,6.5 C21.3,6.3 19.9,6.3 18.5,6.5 Z" />
+    <path
+        android:fillColor="@color/widget_sys_weather_cloud"
+        android:pathData="M16,40 L35,40 C39.8,40 43,36.6 43,32.2 C43,28.1 40.1,24.9 36.2,24.5 C35,19.9 30.8,16.8 25.8,16.8 C20.4,16.8 16,20.8 15.2,26 C11.6,26.5 9,29.5 9,33.2 C9,37 12,40 16,40 Z" />
+</vector>

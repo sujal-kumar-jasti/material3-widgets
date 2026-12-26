@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Dynamic Material You widget color tokens (API < 31 light fallbacks) -->
+    <color name="widget_sys_surface">#FFEAE5F0</color>
+    <color name="widget_sys_surface_alt">#FFDAD1E8</color>
+    <color name="widget_sys_accent">#FF6750A4</color>
+    <color name="widget_sys_accent_secondary">#FF7D5260</color>
+    <color name="widget_sys_ink">#FF1D1B20</color>
+    <color name="widget_sys_ink_muted">#FF49454F</color>
+    <color name="widget_sys_hand_hour">#FF4F378B</color>
+    <color name="widget_sys_hand_minute">#FFB69DF8</color>
+    <color name="widget_sys_hand_second">#FF6750A4</color>
+    <color name="widget_sys_weather_sun">#FFFFC107</color>
+    <color name="widget_sys_weather_moon">#FF8AB4F8</color>
+    <color name="widget_sys_weather_cloud">#FFE8EAED</color>
+</resources>

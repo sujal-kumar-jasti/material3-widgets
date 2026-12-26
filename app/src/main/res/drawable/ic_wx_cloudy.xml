@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:fillColor="@color/widget_sys_weather_cloud"
+        android:pathData="M14,38 L35,38 C40.2,38 44,34.4 44,29.6 C44,25.2 40.8,21.8 36.5,21.3 C35.2,16.1 30.6,12.5 25,12.5 C19.1,12.5 14.2,16.9 13.4,22.6 C9.2,23.2 6,26.6 6,30.7 C6,34.8 9.5,38 14,38 Z" />
+</vector>

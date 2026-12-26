@@ -1,0 +1,6 @@
+{
+  "name": "Material 3 Widgets",
+  "description": "Local-first Material 3 Expressive Android widget studio, modular connector hub, and tracked goal assistant powered by Firebase AI Logic and Jetpack Glance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

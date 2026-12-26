@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/clock_bg"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:contentDescription="@string/widget_name_scallop_clock"
+        android:scaleType="fitCenter"
+        android:src="@drawable/shape_bg_scallop" />
+
+    <!-- Fallback static date (hidden programmatically on API 31+ where the 180° orbiting date badge is active) -->
+    <TextClock
+        android:id="@+id/clock_date"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="34dp"
+        android:fontFamily="@font/outfit"
+        android:format12Hour="EEE d"
+        android:format24Hour="EEE d"
+        android:textColor="@color/widget_sys_ink_muted"
+        android:textSize="11sp"
+        android:textStyle="bold" />
+
+    <AnalogClock
+        android:id="@+id/native_analog_clock"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_gravity="center"
+        android:layout_margin="12dp"
+        android:dial="@drawable/ic_clock_dial_blank"
+        android:hand_hour="@drawable/ic_clock_hand_hour"
+        android:hand_minute="@drawable/ic_clock_hand_minute"
+        android:hand_second="@drawable/ic_clock_hand_second" />
+
+</FrameLayout>

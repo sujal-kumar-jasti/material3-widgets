@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="2dp">
+
+    <ImageView
+        android:id="@+id/clover_bg"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:importantForAccessibility="no"
+        android:scaleType="fitCenter"
+        android:src="@drawable/shape_bg_clover" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="14dp">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/clover_water_btn"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:background="@drawable/bg_widget_pill_accent"
+                android:contentDescription="Log water 250 ml"
+                android:padding="10dp"
+                android:src="@drawable/ic_wdg_drop_on_accent" />
+
+            <ImageView
+                android:id="@+id/clover_focus_btn"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:layout_marginStart="12dp"
+                android:background="@drawable/bg_widget_pill_secondary"
+                android:contentDescription="Log focus 25 min"
+                android:padding="10dp"
+                android:src="@drawable/ic_wdg_timer" />
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/clover_plus_btn"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginTop="4dp"
+            android:background="@drawable/bg_widget_pill_accent"
+            android:contentDescription="Open quick log"
+            android:padding="8dp"
+            android:src="@drawable/ic_wdg_plus" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/clover_habit_btn"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:background="@drawable/bg_widget_pill_secondary"
+                android:contentDescription="Check in habit"
+                android:padding="10dp"
+                android:src="@drawable/ic_wdg_check" />
+
+            <ImageView
+                android:id="@+id/clover_open_btn"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:layout_marginStart="12dp"
+                android:background="@drawable/bg_widget_pill_alt"
+                android:contentDescription="Open app"
+                android:padding="11dp"
+                android:src="@drawable/ic_wdg_open" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

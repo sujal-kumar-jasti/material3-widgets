@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:fillColor="@color/widget_sys_weather_cloud"
+        android:pathData="M14,30 L35,30 C39.8,30 43,26.6 43,22.2 C43,18.1 40.1,14.9 36.2,14.5 C35,9.9 30.8,6.8 25.8,6.8 C20.4,6.8 16,10.8 15.2,16 C11.6,16.5 9,19.5 9,23.2 C9,27 11.4,30 14,30 Z" />
+    <path
+        android:fillColor="@color/widget_sys_weather_moon"
+        android:pathData="M16,34 L18.5,34 L16,42 L13.5,42 Z M24,34 L26.5,34 L24,42 L21.5,42 Z M32,34 L34.5,34 L32,42 L29.5,42 Z" />
+</vector>

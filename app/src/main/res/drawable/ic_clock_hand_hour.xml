@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Bold Pixel-style rounded pill hour hand -->
+    <path
+        android:fillColor="@color/widget_sys_hand_hour"
+        android:pathData="M90,56 C90,50.5 94.5,46 100,46 C105.5,46 110,50.5 110,56 L110,100 C110,105.5 105.5,110 100,110 C94.5,110 90,105.5 90,100 Z" />
+</vector>

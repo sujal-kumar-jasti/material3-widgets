@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Sleek Pixel-style rounded pill minute hand -->
+    <path
+        android:fillColor="@color/widget_sys_hand_minute"
+        android:pathData="M91.5,38 C91.5,33.3 95.3,29.5 100,29.5 C104.7,29.5 108.5,33.3 108.5,38 L108.5,100 C108.5,104.7 104.7,108.5 100,108.5 C95.3,108.5 91.5,104.7 91.5,100 Z" />
+</vector>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/combo_bg"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:contentDescription="@string/widget_name_calendar_clock_combo"
+        android:scaleType="fitXY"
+        android:src="@drawable/shape_bg_wide_squircle" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="12dp">
+
+        <FrameLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="0.46">
+
+            <AnalogClock
+                android:id="@+id/combo_analog_clock"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_gravity="center"
+                android:layout_margin="6dp"
+                android:dial="@drawable/ic_clock_dial_blank"
+                android:hand_hour="@drawable/ic_clock_hand_hour"
+                android:hand_minute="@drawable/ic_clock_hand_minute"
+                android:hand_second="@drawable/ic_clock_hand_second" />
+        </FrameLayout>
+
+        <ImageView
+            android:id="@+id/combo_month_img"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginStart="8dp"
+            android:layout_weight="0.54"
+            android:contentDescription="Month calendar"
+            android:scaleType="fitCenter" />
+    </LinearLayout>
+</FrameLayout>
